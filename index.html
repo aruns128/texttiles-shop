@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TextileTrendz</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans">
+    <!-- Navbar -->
+    <header class="bg-gradient-to-r from-purple-700 via-pink-600 to-red-500 shadow-md sticky top-0 z-50">
+        <nav class="max-w-6xl mx-auto flex justify-between items-center py-4 px-6">
+            <div class="text-2xl font-extrabold text-white tracking-wide">TextileTrendz</div>
+            <ul class="hidden md:flex gap-6 text-white font-medium">
+                <li><a href="#" class="hover:text-yellow-300 transition">Home</a></li>
+                <li><a href="#products" class="hover:text-yellow-300 transition">Shop</a></li>
+                <li><a href="#story" class="hover:text-yellow-300 transition">Our Story</a></li>
+                <li><a href="#whyus" class="hover:text-yellow-300 transition">Why Us</a></li>
+                <li><a href="#testimonials" class="hover:text-yellow-300 transition">Testimonials</a></li>
+                <li><a href="#contact" class="hover:text-yellow-300 transition">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section
+        class="relative h-[70vh] md:h-[80vh] lg:h-[90vh] flex items-center justify-center text-center text-white px-4 sm:px-6 lg:px-8 bg-cover bg-center"
+        style="background-image: url('images/landing_image.jpg');">
+        <div class="absolute inset-0 bg-black/50"></div>
+        <div class="relative z-10 max-w-2xl">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 leading-snug drop-shadow-lg">
+                Discover Timeless Fabrics
+            </h1>
+            <p class="text-base sm:text-lg md:text-xl mb-6">Luxury, tradition, and modern design woven together.</p>
+            <a href="#products"
+                class="inline-block bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-6 py-3 rounded-full font-semibold transition shadow-lg">
+                Shop Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products" class="max-w-6xl mx-auto py-16 px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Featured Fabrics</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <!-- Product Card -->
+            <div class="bg-white rounded-xl overflow-hidden shadow hover:-translate-y-2 transition flex flex-col">
+                <img src="images/cotton_fabric.jpg" alt="Cotton Fabric" class="w-full h-64 object-cover">
+                <div class="p-4 flex-1 flex flex-col justify-between">
+                    <h3 class="text-lg font-semibold mb-2">Pure Cotton</h3>
+                    <p class="text-gray-600 text-sm">Soft, breathable, perfect for daily wear.</p>
+                    <p class="text-purple-800 font-bold mt-2">₹549/m</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl overflow-hidden shadow hover:-translate-y-2 transition flex flex-col">
+                <img src="images/silk_fabric.jpg" alt="Silk Fabric" class="w-full h-64 object-cover">
+                <div class="p-4 flex-1 flex flex-col justify-between">
+                    <h3 class="text-lg font-semibold mb-2">Luxury Silk</h3>
+                    <p class="text-gray-600 text-sm">Shimmering finish, elegant for all occasions.</p>
+                    <p class="text-purple-800 font-bold mt-2">₹1399/m</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl overflow-hidden shadow hover:-translate-y-2 transition flex flex-col">
+                <img src="images/lenin_fabric.jpg" alt="Linen Fabric" class="w-full h-64 object-cover">
+                <div class="p-4 flex-1 flex flex-col justify-between">
+                    <h3 class="text-lg font-semibold mb-2">Classic Linen</h3>
+                    <p class="text-gray-600 text-sm">Durable, crisp, and stylishly natural.</p>
+                    <p class="text-purple-800 font-bold mt-2">₹999/m</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Us -->
+    <section id="whyus" class="bg-gray-100 py-16 px-6">
+        <h2 class="text-3xl font-bold text-center mb-12">Why Choose TextileTrendz?</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto text-center">
+            <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold mb-3 text-purple-800">Premium Quality</h3>
+                <p class="text-gray-600">Every fabric is handpicked for unmatched durability and finish.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold mb-3 text-purple-800">Heritage Craft</h3>
+                <p class="text-gray-600">We preserve traditional weaving techniques with a modern touch.</p>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow hover:shadow-lg transition">
+                <h3 class="text-xl font-semibold mb-3 text-purple-800">Customer Trust</h3>
+                <p class="text-gray-600">Thousands of happy customers trust us for luxury textiles.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Timeline -->
+    <section id="story" class="bg-gradient-to-b from-purple-50 to-purple-100 py-20 px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 text-purple-900">Our Story</h2>
+
+        <div class="relative max-w-4xl mx-auto">
+            <!-- Vertical Line -->
+            <div class="absolute left-1/2 transform -translate-x-1/2 h-full border-l-4 border-purple-300"></div>
+
+            <!-- Timeline Item 1 -->
+            <div class="mb-12 flex flex-col md:flex-row items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pr-10 text-right md:text-right">
+                    <h3 class="text-xl font-semibold text-purple-800">2020</h3>
+                    <p class="text-gray-700">TextileTrendz was founded with a mission to bring premium fabrics directly
+                        from artisans to your doorstep.</p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="mb-12 flex flex-col md:flex-row-reverse items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pl-10 text-left">
+                    <h3 class="text-xl font-semibold text-purple-800">2021</h3>
+                    <p class="text-gray-700">We expanded our collection to include sustainable cotton and eco-friendly
+                        linen.</p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="mb-12 flex flex-col md:flex-row items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pr-10 text-right">
+                    <h3 class="text-xl font-semibold text-purple-800">2022</h3>
+                    <p class="text-gray-700">Partnered with skilled silk weavers to bring timeless, luxurious fabrics.
+                    </p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="mb-12 flex flex-col md:flex-row-reverse items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pl-10 text-left">
+                    <h3 class="text-xl font-semibold text-purple-800">2023</h3>
+                    <p class="text-gray-700">Launched our online store, making handcrafted fabrics accessible worldwide.
+                    </p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div class="mb-12 flex flex-col md:flex-row items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pr-10 text-right">
+                    <h3 class="text-xl font-semibold text-purple-800">2024</h3>
+                    <p class="text-gray-700">Introduced luxury limited-edition collections and collaborations with
+                        designers.</p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+
+            <!-- Timeline Item 6 -->
+            <div class="flex flex-col md:flex-row-reverse items-center md:items-start">
+                <div class="w-full md:w-1/2 md:pl-10 text-left">
+                    <h3 class="text-xl font-semibold text-purple-800">2025</h3>
+                    <p class="text-gray-700">Today, we stand as a symbol of elegance, heritage, and sustainable luxury
+                        in textiles.</p>
+                </div>
+                <div class="hidden md:block w-8 h-8 bg-purple-800 rounded-full border-4 border-white shadow-lg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-16 px-6 bg-gradient-to-r from-purple-50 to-yellow-50">
+        <h2 class="text-3xl font-bold text-center mb-12">What Our Customers Say</h2>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white shadow rounded-xl p-6">
+                <p class="text-gray-600 italic">"The silk fabrics are beyond luxurious. TextileTrendz has become my
+                    go-to store for every festive occasion!"</p>
+                <h4 class="mt-4 font-semibold text-purple-800">– Anjali Sharma</h4>
+            </div>
+            <div class="bg-white shadow rounded-xl p-6">
+                <p class="text-gray-600 italic">"High quality at fair prices. Their cotton fabric is the most
+                    comfortable I’ve ever worn."</p>
+                <h4 class="mt-4 font-semibold text-purple-800">– Rajesh Kumar</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="relative py-16 bg-fixed bg-center bg-cover text-white text-center"
+        style="background-image: url('images/landing_image.jpg');">
+        <div class="absolute inset-0 bg-black/60"></div>
+        <div class="relative z-10">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Elevate Your Wardrobe with TextileTrendz</h2>
+            <p class="mb-6 text-lg">Luxury fabrics delivered with trust and tradition.</p>
+            <a href="#products"
+                class="bg-yellow-400 hover:bg-yellow-500 text-gray-900 px-6 py-3 rounded-full font-semibold transition shadow-lg">
+                Explore Collection
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-gradient-to-b from-purple-100 to-white py-20 px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 text-purple-900">Get in Touch</h2>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+
+            <!-- Contact Form -->
+            <div class="bg-white shadow-lg rounded-2xl p-8">
+                <h3 class="text-2xl font-semibold mb-6 text-purple-800">Send us a message</h3>
+                <form class="space-y-5">
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Name</label>
+                        <input type="text" placeholder="Your Name"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Email</label>
+                        <input type="email" placeholder="Your Email"
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Message</label>
+                        <textarea rows="5" placeholder="Write your message..."
+                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-purple-500 focus:outline-none"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="w-full bg-purple-700 hover:bg-purple-800 text-white font-semibold py-3 rounded-lg transition-all">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="flex flex-col justify-center bg-purple-800 text-white rounded-2xl p-8 shadow-lg">
+                <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+                <p class="mb-4"><strong>📍 Address:</strong> 123 Textile Street, Chennai, India</p>
+                <p class="mb-4"><strong>📞 Phone:</strong> +91 98765 43210</p>
+                <p class="mb-6"><strong>✉️ Email:</strong> contact@textiletrendz.com</p>
+
+                <!-- Map Placeholder -->
+                <div class="w-full h-48 bg-gray-200 rounded-lg overflow-hidden">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.400000!2d80.2707!3d13.0827!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265d6c!2sChennai%2C%20India!5e0!3m2!1sen!2sin!4v1610000000000"
+                        class="w-full h-full border-0" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-gray-400 py-8 text-center">
+        <p>&copy; 2025 TextileTrendz | Crafted with Care •
+            <a href="#" class="text-yellow-400 hover:underline">Privacy Policy</a>
+        </p>
+    </footer>
+</body>
+
+</html>
